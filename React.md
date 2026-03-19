@@ -1,4 +1,4 @@
-# Class Component – Sequence Diagram
+# 1. Class Component – Sequence Diagram
 ## 📌 Flow (Mount + Update)
 
 ```
@@ -21,4 +21,31 @@ shouldComponentUpdate()
 render()
         ↓
 componentDidUpdate()
+```
+# 2. Functional Component (Hooks) – Sequence Diagram
+## 📌 Flow
+
+```
+User Action / App Start
+        ↓
+Function executes
+        ↓
+useState initialized
+        ↓
+return JSX (render)
+        ↓
+useEffect() runs (after render)
+        ↓
+(UI shown)
+
+--- When state changes ---
+
+setState()
+        ↓
+Function re-executes
+        ↓
+New JSX returned
+        ↓
+useEffect() runs again (if dependency changes)
+
 ```
